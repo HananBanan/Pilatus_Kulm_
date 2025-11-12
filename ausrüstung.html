@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ausrüstung - Pilatus-Abenteuer</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand"><a href="index.html">Pilatus-Abenteuer</a></div>
+<nav class="main-nav" aria-label="Hauptnavigation">
+  <a href="index.html" class="nav-link">Startseite</a>
+  <a href="ausruestung.html" class="nav-link">Ausrüstung</a>
+  <a href="tiere_pflanzen.html" class="nav-link">Tiere &amp; Pflanzen</a>
+  <a href="kontakt.html" class="nav-link">Kontakt</a>
+</nav>
+
+  </header>
+
+  <main class="container">
+    <article>
+      <h1>Ausrüstung</h1>
+      <p>Hier findest du Tipps, was du für den Aufstieg auf den Pilatus mitnehmen solltest.</p>
+
+      <h2>Grundausstattung im Sommer</h2>
+      <ul>
+        <li>Gute Wanderschuhe mit Profil</li>
+        <li>Dünne Regenjacke</li>
+        <li>Bequeme Kleidung und Kopfbedeckung</li>
+        <li>Rucksack mit Wasser, Snacks</li>
+        <li>Karte oder GPS, Sonnencreme</li>
+      </ul>
+
+      <img src="img/sonne.jpg" alt="sonne" >
+
+      <h2>Optional</h2>
+  <p>Je nach Vorliebe können auch Wanderstöcken, eine Kamera zum Fotografieren oder ein Erste-Hilfe-Set mitgenommen werden.</p>
+
+<h2>Route</h2>
+<p>Wir empfehlen eine Wanderapp wie Komoot, um nicht vom Pfad abzukommen.</p>
+
+      <h2>Kalorienrechner</h2>
+      <p>Hier kannst du deinen Energieverbrauch berechnen lassen! Gib dein Gewicht, die Wanderdauer und die Anstrengung ein.</p>
+
+      <div class="calc">
+        <label for="gewicht">Gewicht (kg):</label>
+        <input type="number" id="gewicht" placeholder="z. B. 70" min="30" max="200">
+
+        <label for="dauer">Dauer (Stunden):</label>
+        <input type="number" id="dauer" placeholder="z. B. 4" min="0.1" step="0.1">
+
+        <label for="anstrengung">Anstrengung:</label>
+        <select id="anstrengung">
+          <option value="4">Leicht (spazieren)</option>
+          <option value="5.7" selected>Normal (wandern)</option>
+          <option value="7">Anstrengend (bergauf)</option>
+        </select>
+
+        <button id="calcBtn">Berechnen</button>
+        <p id="calcResult" class="result">Bitte Angaben machen und auf "Berechnen" klicken.</p>
+      </div>
+
+      <p class="note">Hinweis: Dies ist eine grobe Schätzung. Echte Werte hängen von Tempo, Rucksackgewicht und Fitness ab.</p>
+
+      <p><a href="index.html">Zurück zur Startseite</a></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Pilatus-Abenteuer</p>
+  </footer>
+</body>
+</html>
+
